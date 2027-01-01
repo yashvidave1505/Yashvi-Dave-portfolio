@@ -1,0 +1,44 @@
+YASHVI INDRAVADAN DAVE
+Computer Engineering Student
++91 9409402630 | yashvidave1505@gmail.com | https://www.linkedin.com/in/yashvi-dave-098200317
+
+PROFESSIONAL SUMMARY
+Computer Engineering undergraduate interested in software development, full-stack web technologies, and applied Artificial Intelligence. Building project-based experience across web applications and AI concepts, with participation in national-level and developer hackathons.
+
+EDUCATION
+Madhuben and Bhanubhai Patel Institute of Technology (MBIT) — Anand, Gujarat
+B.Tech in Computer Engineering – CVM University
+Expected Graduation: 2028 | CGPA: 7.5/10
+
+TECHNICAL SKILLS
+- Programming Languages: C, C++, Java, Python, JavaScript, TypeScript
+- Web Development: HTML5, CSS3, React.js, Node.js, Express.js, PHP, REST APIs
+- Databases: MongoDB, SQLite, MySQL
+- Developer Tools: Git, GitHub, VS Code, Vite, ESLint
+- AI / Emerging Technologies: Ollama, FastAPI, Retrieval-Augmented Generation (RAG)
+
+PROJECTS
+1. AETHER AI | React, TypeScript, Vite, Tailwind CSS, FastAPI, Python, SQLite, Ollama
+   - Developing a local-first desktop AI assistant inspired by JARVIS and FRIDAY, focusing on intelligent assistance and local AI integration.
+   - Planning a modular architecture combining a React and TypeScript frontend with a Python-based FastAPI backend.
+   - Working on the application foundation and backend integration with Ollama for local model support.
+
+2. BizNest | MongoDB, Express.js, React.js, Node.js, JWT, Mongoose, Axios, Recharts
+   - Developed a business management application concept designed to help small and micro businesses manage daily operations.
+   - Designed the proposed system to support product, customer, order, expense, and invoice management.
+   - Planned business performance visualisation using Recharts and authentication using JWT.
+
+3. NexusBiz | React.js, TypeScript, Vite, ESLint
+   - Built a frontend web application using React.js and TypeScript with Vite as the development and build tool.
+   - Used ESLint to support code quality and maintain consistency across the codebase.
+
+HACKATHON EXPERIENCE
+- National-Level Hackathon | VIT Chennai
+  Worked on an AI-powered early warning system concept for predicting and preventing MSME business failure.
+- Devfolio Hackathon | JIET, Jodhpur
+  Explored a gesture-control solution for people with disabilities to improve accessibility.
+- 36-Hour Hackathon | MBIT in Collaboration with IEEE
+  Participated in a 36-hour hackathon involving collaborative problem-solving, teamwork, and project development under time constraints.
+
+AREAS OF INTEREST
+Software Development | Full-Stack Web Development | Artificial Intelligence | Photography
